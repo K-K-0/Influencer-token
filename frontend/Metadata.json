@@ -1,0 +1,15 @@
+{
+    "name": "CreatorToken",
+    "symbol": "CR8R",
+    "description": "Token for my creator community",
+    "image": "https://example.com/logo.png",
+    "attributes": [],
+    "properties": {
+        "files": [
+            {
+                "uri": "https://example.com/logo.png",
+                "type": "image/png"
+            }
+        ]
+    }
+}

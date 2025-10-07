@@ -1,14 +1,23 @@
 
+import { ConnectionProvider, WalletProvider } from '@solana/wallet-adapter-react'
 import './App.css'
+import { WalletDisconnectButton, WalletModalProvider, WalletMultiButton } from '@solana/wallet-adapter-react-ui'
+import { CreatorToken } from './components/MintToken'
 
 function App() {
 
 
   return (
-    <>
-      <h1>Hello World</h1>
-    </>
+    <ConnectionProvider endpoint='https://api.devnet.solana.com'>
+      <WalletProvider wallets={[]} autoConnect>
+        <WalletModalProvider>
+          <WalletMultiButton/>
+          <WalletDisconnectButton/>
+          <CreatorToken/>
+        </WalletModalProvider>
+      </WalletProvider>
+    </ConnectionProvider>
   )
 }
 
-export default App
+export default App;
