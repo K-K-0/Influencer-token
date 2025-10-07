@@ -8,12 +8,11 @@ import {
     getAssociatedTokenAddress,
     createAssociatedTokenAccountInstruction,
     createMintToInstruction,
-    MINT_SIZE,
 } from "@solana/spl-token";
 
+const MINT_SIZE = 82;
 
-
-export function CreatorToken() {
+export default function Token() {
     const { connection } = useConnection();
     const wallet = useWallet();
 

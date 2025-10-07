@@ -2,7 +2,7 @@
 import { ConnectionProvider, WalletProvider } from '@solana/wallet-adapter-react'
 import './App.css'
 import { WalletDisconnectButton, WalletModalProvider, WalletMultiButton } from '@solana/wallet-adapter-react-ui'
-import { CreatorToken } from './components/MintToken'
+import Token from './components/MintToken'
 
 function App() {
 
@@ -13,7 +13,7 @@ function App() {
         <WalletModalProvider>
           <WalletMultiButton/>
           <WalletDisconnectButton/>
-          <CreatorToken/>
+          <Token/>
         </WalletModalProvider>
       </WalletProvider>
     </ConnectionProvider>
